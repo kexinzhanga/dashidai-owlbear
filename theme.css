@@ -119,3 +119,5 @@ a{color:var(--gold)}
 #content .seg button{font-size:13px;padding:8px 4px}
 @media(max-width:344px){.brand{font-size:16px}.brand svg{width:20px}#who{max-width:33%}#content{padding:12px}header{padding:0 9px}.btn{padding:6px 7px}.seg button{font-size:12px}#content .row{gap:5px}}
 @media(max-height:530px){nav button{flex-direction:row}header{height:43px}}
+
+.cast{padding:2px 0 8px}.cast input{font:500 23px/1.5 Consolas,monospace;letter-spacing:1px;padding:10px 13px;color:#fff4d9;border-color:#64778e}.cast input:focus{border-color:#ffd48f}.cast .primary{min-height:48px;font-size:17px}
