@@ -258,3 +258,24 @@ button.chip{padding:5px 11px;white-space:normal;background:#393045}
 .axis input{padding:7px 2px;text-align:center;margin:0;flex:1}
 .axis strong{font:600 14px var(--mono);margin-right:2px;color:var(--gold)}
 @media(max-width:350px){.axes{gap:8px}.axis{gap:3px}.axis .step{width:22px;height:22px}.appearance{padding:11px}.styleLink{font-size:11px;padding:4px}.roleLine{gap:4px}.roleLine .userChip{max-width:32%}}
+
+.fxChoice{border-top:1px solid #ffffff15;padding:15px 0 5px}
+.fxChoice .check{gap:9px;color:#e1e5f3}
+.fxChoice input{width:17px;height:17px}
+.testList{display:flex;gap:8px;flex-direction:column}
+.testRow{padding:11px 13px;border:1px solid #ffffff16;border-radius:12px;background:#1a1e2d}
+.testRow .head{flex-wrap:nowrap;gap:5px}
+.testRow .testTarget{display:flex;align-items:center;gap:7px;overflow:hidden;flex:1;min-width:0}
+.testTarget strong,.via{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.testTarget svg{flex:none;color:var(--gold)}
+.via{max-width:44%;font-size:12px;color:#a5bfd9}
+.via.private{color:#d5abff}.via.owner{color:#83e1b3}
+.testRow .ghost{padding:3px;color:var(--soft)}
+.checkMods{display:flex;gap:14px;align-items:baseline;margin-top:7px}
+.checkMods>label{display:flex;align-items:center;gap:9px;flex:none}
+.checkMods>label>input{width:65px;margin:0;padding:5px 6px;text-align:center}
+.checkMods details{margin-left:auto;min-width:0}
+.checkMods details[open]{display:flex;flex-direction:column}
+.checkMods details[open]>label{margin-top:7px}
+@media(max-width:360px){.checkMods:has(details[open]){display:block}.checkMods details[open]{margin-top:8px}.testRow{padding:9px}.testRow .head{gap:3px}}
+
