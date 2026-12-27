@@ -1,0 +1,44 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>大时代 · Boss</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;background:transparent!important;overflow:hidden;width:100%;height:100%;pointer-events:none}
+body{display:grid;align-items:end;color:#fff3d2;user-select:none;font:600 15px/1.2 "Microsoft YaHei UI","PingFang SC",sans-serif;text-shadow:0 1px 3px #000}
+[hidden]{display:none!important}#hud{position:relative;margin:0 3px 4px;filter:drop-shadow(0 3px 2px #08030dbf);--life:#63d995;--health:100%;--shield:0%;--scar:0%}
+.title{display:flex;align-items:center;justify-content:center;margin:0 30px -1px;position:relative}
+.title:before,.title:after{content:'';flex:1;height:19px;align-self:flex-end;border-top:1px solid #d8b274;mask-image:linear-gradient(90deg,transparent,#000);background:linear-gradient(180deg,#1c141be8,#130e13)}
+.title:after{transform:scaleX(-1)}
+.middle{max-width:var(--room,58%);padding:0 16px;display:flex;align-items:center;gap:11px;height:32px;background:linear-gradient(180deg,#37222b 0%,#1e1520 63%,#120d15);border:1px solid #e8bd76;border-bottom:none;clip-path:polygon(0 42%,15px 0,calc(100% - 15px) 0,100% 42%,100% 100%,0 100%)}
+.crown{color:#ffd998;flex:none;filter:drop-shadow(0 0 4px #ff955369)}
+#name{font:700 18px/1.4 SimSun,"Songti SC",serif;letter-spacing:1.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#hp{z-index:2;font:700 16px/1.2 Georgia,serif;letter-spacing:.5px;white-space:pre;color:#fff1cb;position:absolute;right:4px;bottom:4px;text-shadow:0 1px 2px #000,0 -1px 2px #000,0 2px 5px #000}
+#pins{z-index:2;position:absolute;left:9px;bottom:4px;display:flex;align-items:center;gap:10px;font:600 14px Arial}
+#pins span{display:inline-flex;align-items:center;gap:4px;filter:drop-shadow(0 1px 1px #000)}
+.rail{margin:0 15px;position:relative;height:26px;clip-path:polygon(0 50%,13px 0,calc(100% - 13px) 0,100% 50%,calc(100% - 13px) 100%,13px 100%);background:linear-gradient(#ffebae 0,#90633e 25%,#453225 46%,#382116 55%,#a97846 77%,#ffda8e 100%)}
+.rail:before{content:'';position:absolute;inset:2px;clip-path:inherit;background:#130f1a}
+.track{position:absolute;inset:5px 14px;overflow:hidden;background:linear-gradient(#080816,#2e2730 80%);box-shadow:inset 0 1px 4px #000;clip-path:polygon(0 50%,8px 0,calc(100% - 8px) 0,100% 50%,calc(100% - 8px) 100%,8px 100%)}
+.track:after,.bar,.guard,.scar{position:absolute;height:100%;left:0;top:0;transition:width .38s ease}
+.bar{width:var(--health);background:linear-gradient(180deg,#ffefce69 0%,#ffffff00 26%,#00000049 74%,#15061092 100%),var(--life);box-shadow:inset -2px 0 4px #fff7e27a,2px 0 10px var(--life)}
+.guard{width:var(--shield);height:4px;background:#5ad7ff;box-shadow:0 0 5px #3f9cff}
+.scar{width:var(--scar);left:auto;right:0;background:repeating-linear-gradient(126deg,#393a42 0 4px,#56545c 4px 6px)}
+.track:after{content:'';inset:0;background:repeating-linear-gradient(to right,transparent 0 calc(10% - 1px),#0e08176e calc(10% - 1px) 10%)}
+.orn{position:absolute;width:64px;bottom:0;height:35px;z-index:1}
+.orn.right{right:0;transform:scaleX(-1)}
+.orn.left{left:0}
+.armor{position:absolute;right:0;bottom:0;width:36px;height:39px;display:grid;place-items:center;background:linear-gradient(#ffdf9a,#966138);clip-path:polygon(50% 0,99% 18%,92% 65%,75% 85%,50% 100%,25% 85%,8% 65%,1% 18%);z-index:2}
+.armor:before{content:'';position:absolute;inset:2px;clip-path:inherit;background:linear-gradient(120deg,#392a3a,#181629 70%);box-shadow:inset 0 0 8px #ad8152}
+#armor{position:relative;color:#ffdf99;font:700 16px/1 Arial;margin-bottom:3px}
+#hud:after{display:block;content:'';height:8px;width:100%;background:linear-gradient(to right,transparent 22%,#b79152 42%,#ffecbf 50%,#b79152 58%,transparent 78%);clip-path:polygon(0 0,100% 0,100% 20%,52% 20%,50% 100%,48% 20%,0 20%)}
+@media(max-width:540px){.middle{max-width:min(48%,var(--room,48%));padding:0 9px;gap:6px}#name{font-size:16px}.title{margin:0 21px}#hp{font-size:13px;right:13px}#pins{left:5px;gap:6px;font-size:12px}#pins svg{width:13px}.crown{width:17px}}
+@media(max-width:385px){#hp{font-size:12px;right:12px}#pins{display:none}.title{justify-content:flex-start}.title:before{display:none}.middle{max-width:min(55%,var(--room,55%));gap:3px}#name{font-size:14px;letter-spacing:.4px}.orn{width:45px}.armor{width:32px;height:35px}}
+#hp,#pins{border-radius:5px;padding:1px 5px;line-height:1.15;background:#15101bd9}
+#pins:empty{display:none}
+@media(max-width:470px){#pins{display:none}.title{justify-content:flex-start}.title:before{display:none}.middle{max-width:var(--room,55%)}#hp{right:11px;letter-spacing:0;font-size:12px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<script defer src="./boss.js?v=050"></script></head><body>
+<div id="hud" hidden>
+<div class="title"><div class="middle"><svg class="crown" width="23" height="23" viewBox="0 0 24 24" fill="#6e2835" stroke="currentColor" stroke-width="1.45" stroke-linejoin="round"><path d="M2 6l5 5 5-9 5 9 5-5-3 11H5ZM5 20h14"/><path d="M12 8l2 4-2 3-2-3Z" fill="#ffc079"/></svg><span id="name"></span></div><div id="hp"></div><div id="pins"></div></div>
+<div class="rail"><div class="track"><div class="bar"></div><div class="scar"></div><div class="guard"></div></div></div>
+<svg class="orn left" viewBox="0 0 64 35"><defs><g id="flourish" stroke="#e1b476" stroke-linejoin="round" fill="#231929"><path d="M62 5H39L22 1 4 14l17 14 22-1-9-3-15-10 9-5 15 2Z"/><path d="M0 14l18-9 15 9-15 10Z" stroke="#fada98"/><path d="M8 14 18 7l9 7-9 7Z" fill="#aa343d"/><path d="m18 8 3 6-3 6-3-6Z" fill="#ffd09b" stroke="none"/></g></defs><use href="#flourish"/></svg>
+<svg class="orn right" viewBox="0 0 64 35"><use href="#flourish"/></svg>
+<div class="armor"><span id="armor"></span></div>
+</div></body></html>
