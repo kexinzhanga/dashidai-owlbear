@@ -1,6 +1,6 @@
 {
   "name": "大时代骰娘 · 战图血条",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "manifest_version": 1,
   "description": "公开掷骰、暗骰、指定判定、多目标攻击与范围豁免。DM 可设置棋子血条、裁定伤害和撤销扣血。",
   "icon": "https://kexinzhanga.github.io/dashidai-owlbear/icon.svg",
