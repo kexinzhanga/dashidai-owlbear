@@ -8,7 +8,7 @@ body{color:#fff3d2;user-select:none;font:600 15px/1.2 "Microsoft YaHei UI","Ping
 .title:before,.title:after{content:'';flex:1;height:19px;align-self:flex-end;border-top:1px solid var(--edge);mask-image:linear-gradient(90deg,transparent,#000);background:linear-gradient(180deg,#1c141be8,#130e13)}
 .title:after{transform:scaleX(-1)}
 .middle{max-width:var(--room,58%);padding:0 16px;display:flex;align-items:center;gap:11px;height:32px;background:linear-gradient(180deg,var(--ink) 0%,#1e1520 63%,#120d15);border:1px solid var(--edge);border-bottom:none;clip-path:polygon(0 42%,15px 0,calc(100% - 15px) 0,100% 42%,100% 100%,0 100%)}
-.crown{color:#ffd998;flex:none;filter:drop-shadow(0 0 4px #ff955369)}
+.hostile .middle{border-color:#ef7882;background:linear-gradient(180deg,#8b2638 0%,#371626 90%)}.hostile .crown{stroke:#ffc6bb;fill:#911d37}.crown{color:#ffd998;flex:none;filter:drop-shadow(0 0 4px #ff955369)}
 .name{font:700 18px/1.4 SimSun,"Songti SC",serif;letter-spacing:1.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .hp{z-index:2;font:700 16px/1.2 Georgia,serif;letter-spacing:.5px;white-space:pre;color:#fff1cb;position:absolute;right:4px;bottom:4px;text-shadow:0 1px 2px #000,0 -1px 2px #000,0 2px 5px #000}
 .pins{z-index:2;position:absolute;left:9px;bottom:4px;display:flex;align-items:center;gap:10px;font:600 14px Arial}
@@ -72,7 +72,7 @@ body{color:#fff3d2;user-select:none;font:600 15px/1.2 "Microsoft YaHei UI","Ping
  .hud .hp{position:static;order:2;margin:0 8px 0 auto;flex:none}
 }
 </style>
-<script defer src="./boss.js?v=070"></script></head><body>
+<script defer src="./boss.js?v=081"></script></head><body>
 <template id="row"><section class="slot"><div class="hud">
 <div class="title"><div class="middle"><span class="name"></span></div><div class="hp"></div><div class="pins"></div></div>
 <div class="rail"><div class="track"><div class="bar"></div><div class="scar"></div><div class="guard"></div></div></div>
