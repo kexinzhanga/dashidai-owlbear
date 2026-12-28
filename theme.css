@@ -290,3 +290,32 @@ button.chip{padding:5px 11px;white-space:normal;background:#393045}
 .extra.ownerExtras{grid-template-columns:repeat(2,minmax(0,1fr))}
 .ownerExtras strong{display:grid;place-items:center;width:100%;height:34px;margin-top:2px;font-size:16px;color:#cbd4ea}
 .readonlyHint{display:block;color:#a8b3ca;text-align:center;padding:5px}
+.combatProfile{border:1px solid #32394c;border-radius:14px;background:linear-gradient(130deg,#1b1f30,#161927);padding:5px 13px;min-width:0}
+.combatProfile h3,.wardIcon,.flatTag,.types button span,.damageInfo span{display:inline-flex;gap:6px;align-items:center}
+.combatProfile h3{font-size:14px;color:#eef0fa}.combatProfile h3 svg{color:#edc98c}
+.combatProfile .head{min-height:39px}.combatProfile .movesTitle{border-top:1px solid #ffffff14}
+.wardList,.moveStrip,.typeStrip,.damageInfo,.typeFoot{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.wardList{padding:2px 0 12px;gap:7px}
+.wardIcon,.flatTag{position:relative;border:1px solid #42485c;background:#262b3d;border-radius:8px;padding:5px 7px;font-size:12px;line-height:1.3;color:#e2e6f6}
+.litWard,.types .immune{color:white;border-color:var(--aura,#eed499);box-shadow:0 0 9px color-mix(in srgb,var(--aura,#ffe29d) 30%,transparent),inset 0 0 13px #ffdd8120}
+.litWard svg,.types .immune svg{filter:drop-shadow(0 0 4px currentColor) drop-shadow(0 0 2px currentColor)}
+.litWard:after,.types .immune:after{content:'✦';color:#fff6d1;position:absolute;right:-3px;top:-7px;text-shadow:0 0 5px var(--aura,#ffe499);font-size:13px}
+.flatTag{color:#ffdca3}.wardEditor{display:grid;gap:14px;margin:3px 0 14px}.wardEditor .seg{display:grid;grid-template-columns:1fr 1fr}
+.types{display:grid;gap:9px}.school{display:grid;align-items:center;grid-template-columns:28px minmax(0,1fr);gap:6px}
+.school small{font-size:11px;color:#a8b4cd}.school>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.types button{position:relative;min-height:36px;padding:4px 0;background:#222638;border:1px solid #363c51;border-radius:8px;font-size:13px}
+.types button.on,.types button.immune{background:#393039;border-color:#ecc77c}
+.types button.resistant{background:#213c46;border-color:#5db7c7}.types button.resistant:after{content:'✓';position:absolute;right:-2px;top:-5px;color:#a5f6eb;font-size:12px}
+.flatField,.flatField label,.moveSave,.moveRow{display:flex;align-items:center;gap:7px}.flatField label,.moveSave label{flex:1}.flatField input{margin:0;flex:1;height:34px}
+.moveSave .row{gap:5px;align-self:end}.moveSave button{padding:9px 7px;font-size:12px}
+.moveRow{border-top:1px solid #ffffff0d;padding:4px 0;gap:3px}.moveRow .quiet{padding:7px}
+.moveMain{padding:6px 2px;flex:1;background:none;border:0;gap:5px;text-align:left}.moveMain span{min-width:0;flex:1;display:grid;gap:2px}
+.moveMain strong,.moveMain small{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.moveMain strong{font-size:14px;color:#ffe1ae}.moveMain small{color:var(--soft);font-size:11px}
+.moveChip{overflow:hidden;white-space:normal;overflow-wrap:anywhere;max-width:100%;color:#efdaa9;border-color:#685646;background:#332c30;font-size:12px;padding:5px 9px}
+.moveChip svg,.sigil{flex:none}.moveStrip{margin-top:-4px}
+#segments:empty{display:none}#segments{margin-top:-6px}.typeStrip button{font-size:12px;color:#e9ecfa;gap:4px;padding:6px 8px;max-width:100%;white-space:normal;overflow-wrap:anywhere}
+.typeStrip b{font:600 13px var(--mono)}.typeStrip small{font-size:11px;color:#b8c0db}.typeStrip .tagged{background:#252b40;border-color:#505970}.typeStrip .tagged small{color:#f0ebdf}
+.typeModal{width:100%;background:linear-gradient(145deg,#232638,#131726);padding:15px;box-shadow:0 12px 35px #070911d9;border:1px solid #424960;border-radius:16px;display:grid;gap:14px;max-height:calc(100vh - 32px);overflow:auto;min-width:0}
+#confirm{grid-template-columns:minmax(0,1fr)}.typeFoot{justify-content:end}
+.damageInfo{padding-top:8px;gap:7px;border-top:1px solid #ffffff12;font-size:12px;color:var(--soft)}.damageInfo strong{margin-left:auto;color:var(--gold)}
+@media(max-width:350px){.school{grid-template-columns:24px minmax(0,1fr);gap:4px}.types button{font-size:12px}.types button span{gap:3px}.school>div{gap:4px}.typeModal{padding:10px}.combatProfile{padding:4px 9px}.moveSave{flex-wrap:wrap}.moveSave label{flex-basis:100%}}

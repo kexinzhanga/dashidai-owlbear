@@ -71,8 +71,12 @@ body{color:#fff3d2;user-select:none;font:600 15px/1.2 "Microsoft YaHei UI","Ping
  .hud .title:after{order:1;min-width:3px}
  .hud .hp{position:static;order:2;margin:0 8px 0 auto;flex:none}
 }
+.pins{max-width:30%;overflow:hidden;flex-wrap:wrap;max-height:31px;gap:4px}
+.pins .wardIcon{display:inline-flex;padding:3px;position:relative}
+.pins .litWard svg{filter:drop-shadow(0 0 4px currentColor)}
+.pins .litWard:after{content:'✦';color:#fff7e5;position:absolute;top:-2px;right:-1px;font-size:10px}
 </style>
-<script defer src="./boss.js?v=081"></script></head><body>
+<script defer src="./boss.js?v=090"></script></head><body>
 <template id="row"><section class="slot"><div class="hud">
 <div class="title"><div class="middle"><span class="name"></span></div><div class="hp"></div><div class="pins"></div></div>
 <div class="rail"><div class="track"><div class="bar"></div><div class="scar"></div><div class="guard"></div></div></div>

@@ -1,5 +1,5 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>大时代 · 快速血条</title><script src="./quick.js?v=081" defer></script>
+<title>大时代 · 快速血条</title><script src="./quick.js?v=090" defer></script>
 <style>
 *{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;color-scheme:dark;background:transparent;color:#f4f5ff;font:13px/1.3 "Microsoft YaHei UI",system-ui,sans-serif}
 #quick{height:100%;overflow:auto;padding:5px 9px 9px;border-radius:11px;background:radial-gradient(ellipse at top,#29273c,#131622 84%);scrollbar-width:thin;scrollbar-color:#49475d transparent}
@@ -29,5 +29,10 @@ svg{flex:none;vertical-align:middle}
 .emptyQuick{justify-content:center;height:100%;color:#cad0df;gap:10px}
 #note{position:fixed;bottom:6px;left:5%;max-width:90%;padding:5px 9px;background:#302430;color:#ffdaac;border-radius:6px}
 #note:empty{display:none}
+.qDefs,.qMoves{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin:4px 0}.qDefs b{font-size:11px;color:#ffd79a}
+.wardIcon{border:1px solid #42485c;border-radius:6px;padding:4px;display:grid;place-items:center;position:relative;background:#23273b}
+.wardIcon.litWard{border-color:var(--aura);box-shadow:0 0 7px color-mix(in srgb,var(--aura) 48%,transparent)}
+.litWard svg{filter:drop-shadow(0 0 4px currentColor)}.litWard:after{content:'✦';position:absolute;right:-4px;top:-6px;color:#fff3d2}
+.qMove{width:auto;max-width:100%;gap:5px;padding:4px 7px;color:#ffddac;background:#373038;border-color:#65534b;font-size:12px;overflow-wrap:anywhere;height:auto}
 @media(max-width:229px){#quick{padding:5px}.qGrid{gap:5px;grid-template-columns:minmax(0,2fr) minmax(0,1fr)}.qStep{width:19px}.onlyHP{grid-template-columns:1fr}.qTop{gap:1px}.qTop button{width:23px}}
 </style></head><body><div id="quick">正在载入…</div><div id="note" role="status"></div></body></html>
