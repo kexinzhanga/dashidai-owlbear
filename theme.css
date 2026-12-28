@@ -279,3 +279,7 @@ button.chip{padding:5px 11px;white-space:normal;background:#393045}
 .checkMods details[open]>label{margin-top:7px}
 @media(max-width:360px){.checkMods:has(details[open]){display:block}.checkMods details[open]{margin-top:8px}.testRow{padding:9px}.testRow .head{gap:3px}}
 
+
+.extra.ownerExtras{grid-template-columns:repeat(2,minmax(0,1fr))}
+.ownerExtras strong{display:grid;place-items:center;width:100%;height:34px;margin-top:2px;font-size:16px;color:#cbd4ea}
+.readonlyHint{display:block;color:#a8b3ca;text-align:center;padding:5px}
