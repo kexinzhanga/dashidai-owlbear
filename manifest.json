@@ -1,6 +1,6 @@
 {
   "name": "大时代骰娘 · 战图血条",
-  "version": "0.9.0",
+  "version": "0.9.1",
   "manifest_version": 1,
   "description": "多面骰、优劣势、暗骰、指定玩家判定、多目标攻击与范围豁免。棋子预置攻击、分段伤害、抗性、免疫与固定免伤，支持双 Boss 血条。",
   "icon": "https://kexinzhanga.github.io/dashidai-owlbear/icon.svg",
