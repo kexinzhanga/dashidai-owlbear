@@ -1,8 +1,8 @@
 {
   "name": "大时代骰娘 · 战图血条",
-  "version": "0.7.2",
+  "version": "0.8.0",
   "manifest_version": 1,
-  "description": "多面骰动画、暗骰、棋子判定、多目标攻击与范围豁免。右键快编、双 Boss 血条、护甲和自定义资源。",
+  "description": "多面骰、优劣势、暗骰、指定玩家判定、多目标攻击与范围豁免。右键快编、双 Boss 血条、护甲和自定义资源。",
   "icon": "https://kexinzhanga.github.io/dashidai-owlbear/icon.svg",
   "background_url": "https://kexinzhanga.github.io/dashidai-owlbear/background.html",
   "action": {

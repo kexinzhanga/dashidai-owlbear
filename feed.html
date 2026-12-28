@@ -1,0 +1,26 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>最近战斗记录</title>
+<style>
+*{box-sizing:border-box}
+html,body{background:transparent;margin:0;overflow:hidden;color:#faf3dc;font:13px/1.4 "Microsoft YaHei UI",system-ui,sans-serif}
+main{overflow:hidden;border-radius:13px;background:linear-gradient(125deg,#232437f7,#0c101ef5);box-shadow:inset 0 0 0 1px #f5d69945}
+button{display:flex;align-items:center;gap:8px;width:100%;height:36px;cursor:pointer;color:inherit;font:inherit;background:transparent;border:0;text-align:left;padding:0 12px}
+button:hover,button:focus-visible{background:#ffffff0e;outline:none}
+header{display:flex;color:#f5d394;align-items:center}
+header button:first-child{font-weight:600;letter-spacing:1px;flex:1}
+svg{width:16px;height:16px;stroke:currentColor;stroke-width:1.6;fill:none;stroke-linecap:round;stroke-linejoin:round;flex:none}
+#fold{width:36px;padding:0 10px}
+.line{display:block;padding:7px 12px;height:56px;border-top:1px solid #ffffff16}
+.caption,.summary{display:flex;align-items:center;gap:7px;white-space:nowrap;min-width:0}
+.caption{font-size:12px;line-height:18px;color:#f5d394}
+.caption time{margin-left:auto;color:#939eb5;flex:none;font-size:11px;font-variant-numeric:tabular-nums}
+.caption span,.summary span{overflow:hidden;text-overflow:ellipsis}
+.caption i{width:5px;height:5px;flex:none;border-radius:50%;background:#72cebc}
+.private .caption{color:#e0bdff}
+.private i{background:#cd9be2}
+.summary{margin-top:2px;font-size:14px;line-height:22px;color:#ecefff}
+.summary b{margin-left:auto;max-width:50%;overflow:hidden;text-overflow:ellipsis;color:#ffdf9f;flex-shrink:0;font-size:16px}
+[hidden]{display:none}
+</style></head><body><main hidden>
+<header><button id="open" title="完整记录"><svg viewBox="0 0 24 24"><path d="M5 3h14v18l-3-2-4 2-4-2-3 2zM9 8h6m-6 4h4"/></svg><span>战斗记录</span></button>
+<button id="fold" title="收起记录" aria-label="收起记录"><svg viewBox="0 0 24 24"><path d="M5 10l7 7 7-7"/></svg></button></header>
+<section aria-live="polite"></section></main><script src="./feed.js?v=080"></script></body></html>
