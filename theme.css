@@ -352,8 +352,12 @@ button.chip{padding:5px 11px;white-space:normal;background:#393045}
 @media(max-width:335px){.bonusPick b{max-width:84px}.bonusPick{gap:5px}}
 
 
-.skillCard h3{overflow-wrap:anywhere;min-width:0}.skillCard .caption{overflow-wrap:anywhere}
-.skillAdmin{border-top:1px solid var(--line);padding-top:9px;gap:9px}
+.skillCard{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px 9px;background:#1b2030;border:1px solid #ffffff16;border-radius:12px;padding:12px}
+.skillCard .head{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) auto}
+.skillCard h3{overflow-wrap:anywhere;min-width:0;line-height:1.5}
+.skillCard h3 svg{margin-right:6px;vertical-align:middle;color:#f6d394}
+.skillCard .caption{overflow-wrap:anywhere;align-self:center}
+.skillCard .usePreset{font-size:12px;align-self:end;padding:4px}
 .skillTargets{display:flex;gap:5px;flex-wrap:wrap}.skillTargets span{background:#2a2c39;color:#f0d49c;border-radius:6px;padding:3px 8px;font-size:12px;overflow-wrap:anywhere}
 .skillCard .grid2,.skillCard label,.moveSave .grid2,.moveSave label{min-width:0}
 
