@@ -490,6 +490,12 @@ html.aimPage,html.aimPage body{color-scheme:normal!important;background:transpar
 [data-frame=sci] .aimRing{border-radius:var(--edge);clip-path:polygon(-5% -36%,111% -36%,111% 111%,-5% 111%)}
 [data-frame=wuxia] .aimRing.victim{color:#ff9d75}
 @media(max-width:380px){#aimDock{padding:8px}.aimTop{gap:6px}#aimDock button{padding:5px 6px}}
+.combatPanel .armory .moveChip{display:inline-flex;align-items:center;gap:6px;max-width:100%;white-space:normal;text-align:left;overflow-wrap:anywhere}
+.combatPanel .armory svg{flex:none}
+.equippedAttack .weaponEffect{color:#d9d6cb;font-size:12px;line-height:1.7;white-space:pre-wrap;overflow-wrap:anywhere;max-height:7em;overflow:auto}
+.skillCard.equippedAttack{grid-template-columns:minmax(0,1fr);gap:6px}
+.equippedAttack .weaponEffect{padding:6px 0;border-top:1px solid #ffffff14}
+.equippedAttack .edges{margin-top:9px}
 
 /* Illustrated header, target portraits and attack controls */
 body[data-frame] #content{padding:8px 9px 18px}
