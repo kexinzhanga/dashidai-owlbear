@@ -1,0 +1,18 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>大时代 · Boss 横幅</title>
+<style>
+html,body,main{margin:0;width:100%;height:100%;pointer-events:none;overflow:hidden;user-select:none;background:transparent!important}
+svg{display:block}
+main.play{animation:life var(--bn-time) linear both}
+.bnVeil{transform-origin:50% 50%;animation:openVeil .6s cubic-bezier(.15,.73,.24,1) both}
+.bnOrnaments{animation:unfold .84s cubic-bezier(.17,.74,.2,1) both;filter:drop-shadow(0 2px 1px #060205)}
+.bnLetters{transform-origin:50% 50%;animation:letters .78s .1s cubic-bezier(.2,.69,.07,1) both;filter:drop-shadow(0 3px 1px #040104) drop-shadow(0 1px 9px var(--bn-ink))}
+.bnLight{animation:glint 2.25s .55s ease-in-out infinite alternate}
+.bnSparks circle{animation:rise 4.2s linear infinite}
+@keyframes life{0%,100%{opacity:0}8%,79%{opacity:1}}
+@keyframes openVeil{from{opacity:.12;transform:scale(.78,.34)}}
+@keyframes unfold{from{clip-path:inset(0 50%)}to{clip-path:inset(0)}}
+@keyframes letters{from{opacity:0;transform:scale(1.15);filter:blur(7px)}}
+@keyframes glint{from{opacity:1}to{opacity:.25}}
+@keyframes rise{0%{opacity:0;transform:translate(0,25px)}26%,56%{opacity:.72}100%{opacity:0;transform:translate(13px,var(--drift))}}
+@media(prefers-reduced-motion:reduce){main *{animation:none!important}main.play{animation-duration:var(--bn-time)}}
+</style><script src="./banner.js?v=0140" defer></script></head><body><main role="status" aria-live="polite"></main></body></html>
