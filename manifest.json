@@ -1,8 +1,8 @@
 {
   "name": "大时代骰娘 · 战图血条",
-  "version": "0.15.4",
+  "version": "0.15.5",
   "manifest_version": 1,
-  "description": "多面骰、优劣势、暗骰、指定玩家判定、多目标攻击、区域施放与分人豁免。按目标组合预设与自定义伤害、抗性、免疫与分类型固定免伤，支持双 Boss 血条和组合命中特效。",
+  "description": "掷骰、战图血条、濒死判定与休息。支持多目标攻击、分人豁免、持续区域结算和扣血后播放战斗特效。",
   "icon": "https://kexinzhanga.github.io/dashidai-owlbear/icon.svg",
   "background_url": "https://kexinzhanga.github.io/dashidai-owlbear/background.html",
   "action": {
