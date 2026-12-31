@@ -1,6 +1,6 @@
 {
   "name": "大时代骰娘 · 战图血条",
-  "version": "0.18.0",
+  "version": "0.18.1",
   "manifest_version": 1,
   "description": "掷骰、战图血条、濒死判定与休息。支持多目标攻击、分人豁免、持续区域结算和扣血后播放战斗特效。",
   "icon": "https://kexinzhanga.github.io/dashidai-owlbear/icon.svg",
