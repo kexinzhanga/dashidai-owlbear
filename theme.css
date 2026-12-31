@@ -401,6 +401,9 @@ button.chip{padding:5px 11px;white-space:normal;background:#393045}
 #reach[hidden]{display:none!important}
 
 /* Personal combat frames, including the on-map picker's toolbar. */
+.riderAdd{font-weight:600;color:#ffbc81;border-left:2px solid #c48547;background:linear-gradient(90deg,#be622b20,transparent);padding:4px 7px}
+.fightControls .seg button[data-a="mode:2"],.fightControls [data-a="addSelf"]{color:#96eab8}
+.fightControls .seg button[data-a^="mode:"]{font-size:12px;white-space:nowrap;gap:3px;padding-inline:2px}
 body[data-frame]{--trim:#ae8651;--accent:#f3ce8a;--metal:#443325;--plate:#1e1b24;--fill:#14131df7;--edge:10px;--stamp:#fff0c2;--glow:#e2af5c23;--blade:#20160a;--curve:50%;--cut:inset(0 round 11px)}
 body[data-frame=modern]{--trim:#61798e;--accent:#87e8d2;--metal:#1b393e;--plate:#1d2937;--fill:#161f2dfa;--edge:14px;--stamp:#c3f7ed;--glow:#71d9ce19;--blade:#092329;--curve:10px;--cut:inset(0 round 14px)}
 body[data-frame=wuxia]{--trim:#a39171;--accent:#f0dcb0;--metal:#663136;--plate:#222d2e;--fill:#111b1bf9;--edge:3px;--stamp:#f5e7c9;--glow:#afc89118;--blade:#351314;--curve:3px;--cut:inset(0 round 2px)}
