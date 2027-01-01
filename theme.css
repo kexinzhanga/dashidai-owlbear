@@ -789,3 +789,6 @@ body[data-frame] #content{padding:8px 9px 16px}
 [data-frame=modern] .combatPanel .primary:not(.dark),[data-frame=sci] .combatPanel .primary:not(.dark),[data-frame=wuxia] .combatPanel .primary:not(.dark){background:linear-gradient(100deg,#19171828,var(--glow),#1716174a),var(--metal);border-color:var(--accent);color:var(--stamp);box-shadow:inset 0 0 0 2px #111a, inset 0 0 0 3px var(--trim)}
 #aimDock,#startAttack{box-shadow:var(--slab-edge);color:var(--stamp)}
 @media(max-width:344px){header{padding-inline:10px;gap:5px}.brand{font-size:16px;gap:7px}.brand svg{width:27px;height:27px}nav{gap:0;padding-inline:5px}nav button{font-size:13px;gap:3px}#content{padding-inline:10px}.cast{padding-inline:13px}.combatPanel .primary{font-size:14px}}
+#content .typeStrip button.needsType,#content .needsValue,#content .recipients.needsValue{border-color:#d69f4e!important;box-shadow:inset 0 0 8px #bb762c42,0 0 5px #edb35947!important;background:linear-gradient(105deg,#5b3a1c97,#241b15)!important;color:#ffe4a2}
+#content .needsType small{color:#ffd58e}
+#content .needsValue:focus{outline:1px solid #ffda90;outline-offset:1px}
