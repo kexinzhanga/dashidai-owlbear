@@ -389,6 +389,13 @@ button.chip{padding:5px 11px;white-space:normal;background:#393045}
 .fxScale input[type=range]{flex:1;min-width:48px;width:auto;padding:0;accent-color:#ecc587;cursor:pointer}
 .fxScale output{min-width:40px;color:#f5d8a0;text-align:right;font-variant-numeric:tabular-nums}
 .fxScale .ghost{min-width:38px;padding:4px;font-size:12px}
+#content [data-log].focusedLog>.card{border-color:#cba76d}
+#content .lifePlan{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;padding:12px;background:#110f0a70;border-block:1px solid #88693c;font-variant-numeric:tabular-nums}
+#content .lifePlan h3{margin:0;text-align:right;max-width:210px;line-height:1.5}
+#content .lifePlan h3:last-child{color:#f1ce89}
+#content [data-k="review.amount"]{font:20px Georgia,serif}
+#content [data-log] .grid2{gap:8px}
+
 
 .fxPlacement{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px 10px;align-items:end;border-block:1px solid #95794e45;padding:10px 0}
 .fxPlacement label{display:grid;gap:5px;min-width:0;font-size:12px;color:#d9c49d}
@@ -792,3 +799,15 @@ body[data-frame] #content{padding:8px 9px 16px}
 #content .typeStrip button.needsType,#content .needsValue,#content .recipients.needsValue{border-color:#d69f4e!important;box-shadow:inset 0 0 8px #bb762c42,0 0 5px #edb35947!important;background:linear-gradient(105deg,#5b3a1c97,#241b15)!important;color:#ffe4a2}
 #content .needsType small{color:#ffd58e}
 #content .needsValue:focus{outline:1px solid #ffda90;outline-offset:1px}
+html.battlePage #who{min-width:0}
+html.battlePage #tools{gap:0;flex:none}
+html.battlePage #tools .windowButton{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;padding:0;color:#f3efe7;background:none;border:0;box-shadow:none;border-radius:0}
+html.battlePage #tools .windowButton:disabled{opacity:.43}
+html.battlePage #tools .windowButton:hover:enabled{background:#fff2}
+html.battlePage #tools [data-a=exitBattle]:hover:enabled{background:#91342d}
+html.foldedBattle,html.foldedBattle body:not(.strip,.hud,.drawer,.float){background:transparent;border:0;box-shadow:none;padding:0}
+html.foldedBattle body>:not(header),html.foldedBattle header>:not(#tools){display:none}
+html.foldedBattle header{align-self:flex-end;gap:0;padding:0;height:36px;width:84px;background:rgb(10 10 10 / 20%);border:0;box-shadow:none}
+html.foldedBattle header:hover,html.foldedBattle header:focus-within{background:#171717}
+html.foldedBattle #tools .windowButton{width:42px;height:36px;color:white;filter:drop-shadow(0 1px 2px #000) drop-shadow(0 0 1px #000)}
+@media(max-width:340px){html.battlePage:not(.savingPage) #who span{display:none}html.battlePage .brand{white-space:nowrap;font-size:15px}}
