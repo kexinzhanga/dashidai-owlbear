@@ -75,10 +75,35 @@ body{color:#fff3d2;user-select:none;font:600 15px/1.2 "Microsoft YaHei UI","Ping
 .pins .wardIcon{display:inline-flex;padding:3px;position:relative}
 .pins .litWard svg{filter:drop-shadow(0 0 4px currentColor)}
 .pins .litWard:after{content:'✦';color:#fff7e5;position:absolute;top:-2px;right:-1px;font-size:10px}
+.frame{position:absolute;inset:0;container-type:inline-size}
+.slot{--action:80px}
+.slot.canDefeat .frame{right:calc(var(--action) + 5px)}
+.defeat,.decision{pointer-events:auto;position:absolute;right:2px;z-index:5}
+.slot button,.slot select{font:600 13px/1.2 "Microsoft YaHei UI",sans-serif;min-height:30px;cursor:pointer;background:linear-gradient(#302920,#151311);color:#f7e0ad;border:1px solid #846a43;box-shadow:inset 0 0 0 2px #191411;text-shadow:0 1px #090807;border-radius:2px}
+.slot .defeat{bottom:13px;width:var(--action);letter-spacing:.5px;font:600 15px Georgia,serif;min-height:33px;background:linear-gradient(#48322a,#211818);border-color:#b09360;color:#ffe3ad}
+.slot button:hover,.slot button:focus-visible{border-color:#f6ce7c;background:linear-gradient(#81512b,#542c18);color:#fff7de}
+.decision{inset:4px 2px 5px;display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:3px 6px;align-items:center;border:1px solid #a78a5c;background:linear-gradient(110deg,#201916,#12100f);padding:4px 8px;box-shadow:inset 0 0 0 2px #241e18}
+.decision strong{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#ffe3aa}
+.decision select{padding:0 4px;min-width:0;max-width:100%;height:26px;min-height:26px;grid-column:1;font-size:12px}
+.decision option{background:#211e1a}
+.decision button{grid-row:1/3;padding:7px 10px}
+.decision .no{grid-column:2;color:#e1daca}
+.decision .yes{grid-column:3;background:linear-gradient(#81411d,#442417);border-color:#bd8c4a}
+.decision .yes:hover{background:#9e5025}
+.slot.confirming .frame,.slot.confirming .defeat,.slot.confirming .nextStage{visibility:hidden}
+.slot.staged .defeat{bottom:4px;min-height:30px}
+.slot .nextStage{pointer-events:auto;position:absolute;right:2px;top:6px;width:var(--action);z-index:5;background:linear-gradient(#37332a,#16150e);color:#f2d68a;font:600 14px Georgia,serif}
+@container(max-width:390px){.slot .defeat{font-size:13px}.decision{gap:2px 4px;padding:4px}.decision button{padding:7px 6px}}
+@media(max-width:390px){.slot{--action:62px}}
 </style>
-<script defer src="./boss.js?v=0170"></script></head><body>
-<template id="row"><section class="slot"><div class="hud">
+<script defer src="./boss.js?v=0210"></script></head><body>
+<template id="row"><section class="slot"><div class="frame"><div class="hud">
 <div class="title"><div class="middle"><span class="name"></span></div><div class="hp"></div><div class="pins"></div></div>
 <div class="rail"><div class="track"><div class="bar"></div><div class="scar"></div><div class="guard"></div></div></div>
 <div class="armor" hidden><span class="ac"></span></div>
-</div></section></template></body></html>
+</div></div></section></template>
+<template id="controls"><button type="button" class="defeat">defeted</button>
+<div class="decision" role="group" aria-label="确认击败" hidden><strong></strong>
+<select aria-label="全队横幅"></select>
+<button type="button" class="no">取消</button><button type="button" class="yes">确认击败</button></div>
+</template></body></html>
